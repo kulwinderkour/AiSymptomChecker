@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+
+# Cache and model files
+.cache/
+__pycache__/
+*.npz
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
